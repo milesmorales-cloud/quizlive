@@ -6,3 +6,6 @@ backend/quizlive.db
 backend/quizlive.db.backup
 # Environment variables
 .env
+
+.agents/
+.claude/

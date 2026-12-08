@@ -126,9 +126,23 @@
                 position: static;
                 border-right: none;
                 border-bottom: 1px solid var(--slate-800);
+                width: 100%;
+                max-width: 100%;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+                scroll-behavior: smooth;
+            }
+
+            .sidebar > *,
+            .sidebar nav > *,
+            .sidebar .sidebar-link {
+                flex-shrink: 0;
+                white-space: nowrap;
             }
         }
     </style>
+    <link rel="stylesheet" href="css/style.css">
     <script>
         // Auth guard — must be first thing that runs
         (function() {
